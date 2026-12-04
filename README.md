@@ -4,12 +4,12 @@
 
 # Tiny checkers engine (4 KB)
 
-A checkers (English draughts) engine in one file of Python, 3,868 bytes.
+A checkers (English draughts) engine in one file of Python, 4,057 bytes.
 It plays the make.fun house ladder over HTTP (`MAKEFUN_ENV_URL`).
 
 Design: negamax alpha-beta with iterative deepening on a fixed node
-budget (12,000 nodes a move, never a clock), a transposition table,
-capture quiescence, and a static eval of material (man 100, king 210)
+budget (20,000 nodes a move, never a clock), a transposition table,
+capture quiescence, and a static eval of material (man 100, king 130)
 plus piece-square terms (advancement, back-rank guard, centre).
 
 Deterministic: the same positions always get the same moves.
